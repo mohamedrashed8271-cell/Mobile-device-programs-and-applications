@@ -1,1 +1,0 @@
-# Mobile-device-programs-and-applications
